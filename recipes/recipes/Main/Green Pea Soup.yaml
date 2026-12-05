@@ -1,0 +1,58 @@
+identifier: d54c49b8-96f4-4582-a0d6-ffdf72b2468d
+title: Green Pea Soup
+section: Main
+created_at: '2026-12-05'
+tags:
+- Onion
+- Soup
+equipment:
+- Blender
+- Hob
+- Large bowl
+- Saucepan
+- Sieve
+serves: 4
+prepTime: PT10M
+cookingTime: PT1H15M
+source:
+  type: book
+  isbn: '9781857971408'
+  page: 50
+  description: The Cranks Recipe Book
+description: An economical and hearty soup, ideal for cold winter days. Serves 4-6.
+ingredients:
+- ingredients:
+  - quantity: 225g
+    ingredient: Green Split Peas
+  - quantity: 1.2 litres
+    ingredient: Water
+  - quantity: '1'
+    ingredient: Onions
+    notes: Large, chopped
+  - quantity: 50g
+    ingredient: Butter / Margarine
+  - quantity: 2 cubes
+    ingredient: Vegetable Stock
+    notes: Stock cubes
+  - quantity: To taste
+    ingredient: Salt
+  - quantity: To taste
+    ingredient: Black Pepper
+steps:
+- steps:
+  - text: Rinse the split peas well in a sieve under cold running water.
+  - text: Put the peas in a large bowl with the measured water.
+  - text: Leave to soak overnight. Don't drain them, as the soaking water is used
+      for the soup.
+  - text: Peel and chop the onion.
+  - text: Melt the butter in a large saucepan over a medium heat.
+  - text: "Add the onion and saut\xE9 until soft and transparent (about 5 minutes)."
+  - text: Add the peas along with their soaking water.
+  - text: Crumble in the stock cubes.
+  - text: Stir until the stock cubes dissolve.
+  - text: Bring to the boil.
+  - text: Reduce the heat to a gentle simmer and cover.
+  - text: Simmer for 1 hour, stirring occasionally, until the peas are completely
+      soft.
+  - text: Season to taste with salt and pepper.
+  - text: If wished, blend until smooth.
