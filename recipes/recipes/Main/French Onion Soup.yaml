@@ -11,14 +11,12 @@ equipment:
 - Saucepan
 serves: 4
 prepTime: PT10M
-cookingTime: PT40M
+cookingTime: PT1H10M
 source:
   type: book
   isbn: '9781857971408'
   page: 64
   description: The Cranks Recipe Book
-description: "One of the great classic soups of all time. It makes a hearty meal served\
-  \ with wholemeal cro\xFBtons and grated cheese floating on the top."
 ingredients:
 - ingredients:
   - quantity: '2'
@@ -47,7 +45,7 @@ steps:
   - text: Peel and finely slice the onions.
   - text: Heat the oil in a large saucepan over a medium heat.
   - text: "Add the onions and saut\xE9, stirring occasionally, until soft and golden\
-      \ brown (about 15-20 minutes)."
+      \ brown (about 45-60 minutes)."
   - text: Add the stock, mixed herbs and yeast extract.
   - text: Season with salt and pepper.
   - text: Bring to the boil.
